@@ -1,6 +1,6 @@
 # Protocol Runner
 
-**Swarm + Structure**
+**Swarm + Structure** · [Source-available under MITNC-1.0](#licensing)
 
 Run an explicit AI workflow, preserve what finished, and recover only the work that failed.
 
@@ -134,4 +134,20 @@ and operation. This repository does not imply unaided authorship of every line.
 
 Private development history and operational data remain private. The public release
 contains the runnable implementation and public examples; release qualification is
-recorded against the public source. See [LICENSE](LICENSE) for reuse terms.
+recorded against the public source.
+
+## Licensing
+
+For revisions after [f2041eb8](https://github.com/Vector-Mosaic/protocol-runner/commit/f2041eb8b60171a3d847e86e4f2b6b43427cc9ec),
+Justin Sublette offers original code, writing and
+research data under the source-available [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+to the extent he holds the relevant rights.
+
+The license excludes Anthropic and the other parties defined in Section 2.
+Redistributions and derivatives, including derived datasets and model weights,
+must preserve that exclusion. Section 2(c) explains how independent users can
+choose their own tools.
+
+[Earlier revisions](https://github.com/Vector-Mosaic/protocol-runner/blob/f2041eb8b60171a3d847e86e4f2b6b43427cc9ec/LICENSE), including
+v0.1.0, retain their [MIT terms](LICENSES/MIT-previous.txt). Dependencies keep
+their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md).

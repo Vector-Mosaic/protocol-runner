@@ -1,6 +1,6 @@
 # Third-party software
 
-Protocol Runner source is released under the MIT license in `LICENSE`.
+[MITNC-1.0](LICENSE) covers current original material. [Prior MIT grants](LICENSES/MIT-previous.txt) remain in effect.
 Dependencies keep their own licenses. The pinned dependency graph is recorded in
 `pnpm-lock.yaml`; installing it obtains each package with its own copyright and
 license files. This source repository does not redistribute a packaged Electron
